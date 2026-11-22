@@ -1,7 +1,7 @@
 /* EJA – eigen stijlen, naast Tailwind CSS */
 @font-face {
     font-family: "Kanit";
-    src: url("fonts/Kanit-Regular.ttf") format("truetype");
+    src: url("fonts/Kanit-Regular.woff2") format("woff2");
     font-style: normal;
     font-weight: 400;
     font-display: swap;
@@ -9,7 +9,7 @@
 
 @font-face {
     font-family: "Kanit";
-    src: url("fonts/Kanit-Medium.ttf") format("truetype");
+    src: url("fonts/Kanit-Medium.woff2") format("woff2");
     font-style: normal;
     font-weight: 500;
     font-display: swap;
@@ -17,7 +17,7 @@
 
 @font-face {
     font-family: "Kanit";
-    src: url("fonts/Kanit-SemiBold.ttf") format("truetype");
+    src: url("fonts/Kanit-SemiBold.woff2") format("woff2");
     font-style: normal;
     font-weight: 600;
     font-display: swap;
