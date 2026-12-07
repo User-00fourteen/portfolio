@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honden API</title>
+    <meta name="description" 
+          content="Een project waarin ik met JavaScript een hondenfoto ophaal via een API.">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/honden-api.js"></script>
+    <script defer src="js/script.js"></script>
+
+</head>
+<body class="m-0">
+    <a href="#inhoud"
+       class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        Ga naar de inhoud
+    </a>
+
+        <header class="w-full">
+            <div class="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2">
+                <p class="text-2xl font-bold">EJA</p>
+                <button id="menuknop"
+                        type="button"
+                        aria-controls="hoofdmenu"
+                        aria-expanded="false"
+                        class="rounded-lg px-3 py-1 text-2xl text-white md:hidden">
+                    <span aria-hidden="true">☰</span>
+                    <span class="sr-only">Menu openen</span>
+                </button>
+
+                <nav id="hoofdmenu" aria-label="Hoofdmenu" class="hidden w-full md:block md:w-auto">
+                    <ul class="flex flex-col gap-2 md:flex-row md:gap-4">
+                        <li>
+                            <a href="index.html"
+                            class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="group relative">
+                            <a href="portfolio.html" class="block rounded-lg px-3 py-2">
+                                Portfolio
+                            </a>
+                            <button id="projectknop" type="button"
+                                    aria-controls="projectmenu"
+                                    aria-expanded="false"
+                                    aria-label="Toon projecten"
+                                    class="rounded-lg px-3 py-2 text-white md:hidden">
+                                ▼
+                            </button>
+
+                            <ul id="projectmenu" class="hidden pl-4 md:absolute md:left-0 md:top-full md:z-10 md:min-w-56 md:rounded-lg md:bg-[#305cff] md:p-2 md:pl-0 md:group-hover:block md:group-focus-within:block">
+                                <li>
+                                    <a href="project-honden-api.html" aria-current="page"
+                                    class="block rounded-lg px-3 py-2">
+                                        Honden-API
+                                    </a>
+                                </li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-portfolio.html">Portfoliowebsite</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-webwiz.html">WebWiz</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-thuisnetwerk.html">Thuisnetwerk</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-kantoornetwerk.html">Kantoornetwerk</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-weerpagina.html">Weerpagina</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="contact.html"
+                            class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-4 gap-6 py-8">
+            <main id="inhoud" class="lg:col-span-3">
+            <h1 class="text-3xl font-bold">Honden-API</h1>
+
+            <p class="mt-4">
+                Deze pagina haalt met JavaScript een hondenfoto op via de Dog API.
+            </p>
+
+            <p id="api-melding" role="status" class="mt-4">
+                Foto laden…
+            </p>
+
+            <div id="api-resultaat" class="mt-4"></div>
+
+            <template id="hond-sjabloon">
+                <figure class="overflow-hidden rounded-lg border border-gray-200 bg-white">
+                    <img data-veld="foto"
+                        src="images/placeholder.png"
+                        alt=""
+                        class="w-full rounded-lg">
+
+                    <figcaption data-veld="bijschrift" class="mt-3"></figcaption>
+                </figure>
+            </template>
+            </main>
+
+
+            <aside>
+                <h2>Links / contact</h2>
+
+                <div class="mx-auto mt-6 size-28 overflow-hidden rounded-full">
+                    <img src="images/profielfoto.png"
+                        alt="Mijn profielfoto"
+                        width="400"
+                        height="533"
+                        class="h-full w-full scale-[1.4] object-cover object-[center_20%]">
+                </div>
+            </aside>
+        </div>
+
+
+        <footer class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4 py-4">
+            <p>
+                <small>
+                    &copy; <span data-jaar>2026</span> EJA
+                </small>
+            </p>
+        </footer>
+
+</body>
+</html>

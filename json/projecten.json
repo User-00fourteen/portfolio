@@ -1,0 +1,44 @@
+[
+  {
+    "titel": "Portfoliowebsite",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder.png",
+    "alt": "Tijdelijke afbeelding voor de portfoliowebsite",
+    "link": "project-portfolio.html"
+  },
+  {
+    "titel": "WebWiz",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder.png",
+    "alt": "Tijdelijke afbeelding voor WebWiz",
+    "link": "project-webwiz.html"
+  },
+  {
+    "titel": "Thuisnetwerk",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder.png",
+    "alt": "Tijdelijke afbeelding voor Thuisnetwerk",
+    "link": "project-thuisnetwerk.html"
+  },
+  {
+    "titel": "Kantoornetwerk",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder.png",
+    "alt": "Tijdelijke afbeelding voor Kantoornetwerk",
+    "link": "project-kantoornetwerk.html"
+  },
+  {
+    "titel": "Weerpagina",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder.png",
+    "alt": "Tijdelijke afbeelding voor de weerpagina",
+    "link": "project-weerpagina.html"
+  },
+  {
+    "titel": "Honden-API",
+    "samenvatting": "Een voorbeeldpagina die een foto ophaalt via de Dog API.",
+    "afbeelding": "images/placeholder.png",
+    "alt": "Tijdelijke afbeelding voor de Honden-API",
+    "link": "project-honden-api.html"
+  }
+]

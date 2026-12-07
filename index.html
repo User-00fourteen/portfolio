@@ -8,7 +8,11 @@
           content="Welkom op mijn persoonlijke portfolio. Ontdek mijn opleiding, vaardigheden en projecten in systeem- en netwerkbeheer.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
-
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
 <body>
     <a href="#inhoud"
@@ -18,16 +22,56 @@
 
     
 
-        <header class="mx-5 mt-8 rounded-xl md:mx-8">
-            <div class="flex min-h-16 flex-wrap items-center justify-between gap-2 px-5 py-2">
+        <header class="w-full">
+            <div class="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2">
                 <p class="text-2xl font-bold">EJA</p>
+                <button id="menuknop"
+                        type="button"
+                        aria-controls="hoofdmenu"
+                        aria-expanded="false"
+                        class="rounded-lg px-3 py-1 text-2xl text-white md:hidden">
+                    <span aria-hidden="true">☰</span>
+                    <span class="sr-only">Menu openen</span>
+                </button>
 
-                <nav aria-label="Hoofdmenu">
-                    <ul class="flex flex-wrap gap-4">
-                        <li><a href="index.html" aria-current="page" class="block rounded-lg bg-blue-100 px-3 py-2 font-semibold text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
-                        <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a></li>
-                        <li><a href="project.html" class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project</a></li>
-                    <li><a href="contact.html" class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
+                <nav id="hoofdmenu" aria-label="Hoofdmenu" class="hidden w-full md:block md:w-auto">
+                    <ul class="flex flex-col gap-2 md:flex-row md:gap-4">
+                        <li>
+                            <a href="index.html"
+                            class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="group relative">
+                            <a href="portfolio.html"
+                            class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                Portfolio
+                            </a>
+                            <button id="projectknop" type="button"
+                                    aria-controls="projectmenu"
+                                    aria-expanded="false"
+                                    aria-label="Toon projecten"
+                                    class="rounded-lg px-3 py-2 text-white md:hidden">
+                                ▼
+                            </button>
+
+                            <ul id="projectmenu" class="hidden pl-4 md:absolute md:left-0 md:top-full md:z-10 md:min-w-56 md:rounded-lg md:bg-[#305cff] md:p-2 md:pl-0 md:group-hover:block md:group-focus-within:block">
+                                <li><a class="block rounded-lg px-3 py-2" href="project-portfolio.html">Portfoliowebsite</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-webwiz.html">WebWiz</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-thuisnetwerk.html">Thuisnetwerk</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-kantoornetwerk.html">Kantoornetwerk</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-weerpagina.html">Weerpagina</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-honden-api.html">Honden-API</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="contact.html"
+                            class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                Contact
+                            </a>
+                        </li>
                     </ul>
                 </nav>
             </div>
@@ -43,44 +87,39 @@
                 </section>
 
                 <section>
-                    <h2>Waar wil je beginnen?</h2>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <article>
-                            <h3>Mijn opleiding</h3>
-                        </article>
-
-                        <a href="portfolio.html"
-                            class="block rounded-xl border border-gray-200 p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
-                                <h3>Mijn projecten</h3>
-                        </a>
-                    </div>
+                    <p class="mb-4">
+                       Welkom op mijn portfolio! Ik volg het graduaat Systeem- en Netwerkbeheer aan AP Hogeschool. Tijdens deze opleiding maak ik kennis met verschillende onderdelen van IT, zoals netwerken, Linux, virtualisatie, webtechnologie en scripting. Ik leer hoe systemen werken en hoe ik problemen stap voor stap kan onderzoeken en oplossen. 
+                    </p>
+                    <p class="mb-4">
+                      Op deze website verzamel ik projecten en opdrachten die ik tijdens mijn opleiding maak. Elk project laat een ander deel van mijn leerproces zien. Sommige opdrachten gingen vlot, terwijl ik bij andere meerdere keren opnieuw moest proberen voordat ik een oplossing vond. Ik wil hier niet alleen het eindresultaat tonen, maar ook laten zien wat ik onderweg heb geleerd.  
+                    </p>
+                    <p class="mb-4">
+                      Dit portfolio is ook een project op zich. Ik heb de pagina’s opgebouwd met HTML en Tailwind CSS en aandacht besteed aan de indeling op verschillende schermgroottes. Ik wilde een website maken waarop bezoekers gemakkelijk kunnen zien wie ik ben en waar ik aan werk. Tijdens het bouwen merkte ik dat kleine aanpassingen soms een groot verschil maken in hoe een pagina eruitziet of werkt.
+                    </p>
+                    <p class="mb-4">
+                      Elke opdracht vraagt om een andere aanpak. Dat merk ik wanneer ik een netwerk opzet, een virtuele machine configureer of een fout in een script zoek. Ik probeer daarom niet alleen een opdracht af te werken, maar ook te begrijpen waarom een oplossing werkt. Die kennis wil ik later kunnen gebruiken om anderen te helpen en betrouwbare systemen te beheren.  
+                    </p>
+                    <p class="mb-4">
+                      Wat mij aanspreekt in IT, is dat er veel verschillende richtingen zijn. Ik heb nog niet genoeg van elk onderwerp gezien om al te beslissen waarin ik mij later wil specialiseren. Daarom wil ik tijdens mijn opleiding verschillende taken uitproberen en ontdekken wat mij het meest ligt.
+                    </p>
+                    <p class="mb-4">
+                      Dit portfolio zal meegroeien met wat ik leer. Nieuwe projecten tonen mijn vooruitgang, terwijl oudere opdrachten laten zien waar ik begonnen ben. Bedankt dat je mijn website bezoekt. Neem gerust een kijkje bij mijn projecten om te zien wat ik tot nu toe heb gemaakt en geleerd.
+                    </p>
                 </section>
 
                 <section>
                     <h2>Uitgelichte projecten</h2>
 
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                        <a href="project.html"
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <a href="project-portfolio.html"
                             class="block rounded-lg border border-gray-200 bg-white p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
-                             <h3>Project 1</h3>
+                             <h3>Project Portfolio</h3>
                         </a>
 
-                        <a href="project-02.html"
+                        <a href="project-webwiz.html"
                             class="block rounded-lg border border-gray-200 bg-white p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
-                             <h3>Project 2</h3>
+                             <h3>Project WebWiz</h3>
                         </a>
-
-                        <a href="project-03.html"
-                            class="block rounded-lg border border-gray-200 bg-white p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
-                             <h3>Project 3</h3>
-                        </a>
-
-                        <a href="project-04.html"
-                            class="block rounded-lg border border-gray-200 bg-white p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
-                             <h3>Project 4</h3>
-                        </a>
-
                     </div>
                 </section>
 
@@ -100,7 +139,11 @@
         </div>
 
             <footer class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4 py-4">
-                <p><small>© 2026 EJA</small></p>
+                <p>
+                    <small>
+                        &copy; <span data-jaar>2026</span> EJA
+                    </small>
+                </p>
             </footer>
 
 
