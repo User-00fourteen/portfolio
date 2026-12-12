@@ -86,3 +86,98 @@ footer {
     border-top: 1px solid #DDE6F5;
     color: #1F2937;
 }
+
+/* Donkere achtergrond en lichte tekst */
+html.dark {
+    color-scheme: dark;
+}
+
+.dark body {
+    background-color: #111827;
+    color: #f3f4f6;
+}
+
+/* Projectkaartjes en zijbalk */
+.dark main article,
+.dark aside,
+.dark main .bg-white {
+    background-color: #1f2937;
+    border-color: #4b5563;
+}
+
+/* Beschrijvingen en hulpteksten */
+.dark main .text-gray-700,
+.dark main .text-gray-600,
+.dark aside .text-gray-700,
+.dark aside .text-gray-600 {
+    color: #d1d5db;
+}
+
+/* Links in de inhoud */
+.dark main a {
+    color: #93c5fd;
+}
+
+.dark main a:hover {
+    color: #bfdbfe;
+}
+
+/* Formuliervelden */
+.dark input,
+.dark textarea,
+.dark select {
+    background-color: #111827;
+    color: #f3f4f6;
+    border-color: #6b7280;
+}
+
+/* Verplichte velden en foutmeldingen */
+.dark main .text-red-700 {
+    color: #fca5a5;
+}
+
+/* Randen van de slideshow en weerkaart */
+.dark main .border-gray-200,
+.dark main .border-gray-300 {
+    border-color: #4b5563;
+}
+
+/* Nummers onder de slideshow */
+.dark main a.bg-blue-100 {
+    background-color: #374151;
+    color: #f3f4f6;
+}
+
+.dark main a.bg-blue-100:hover {
+    background-color: #4b5563;
+}
+
+/* Footer */
+.dark footer {
+    color: #d1d5db;
+    border-color: #4b5563;
+}
+
+/* 404-pagina */
+.dark .foutpagina {
+    background-color: #172554;
+}
+
+.dark .foutpagina a {
+    background-color: #1e40af;
+    color: #ffffff;
+}
+
+.dark .foutpagina a:hover {
+    background-color: #1d4ed8;
+}
+
+/* Zichtbare toetsenbordfocus */
+.dark a:focus-visible,
+.dark button:focus-visible,
+.dark input:focus-visible,
+.dark textarea:focus-visible,
+.dark select:focus-visible {
+    outline-color: #93c5fd;
+    box-shadow: none;
+}

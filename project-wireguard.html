@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wierguard VPN en CUPS en Samba</title>
+    <meta name="description" 
+          content="Mijn project met Proxmox, WireGuard VPN, Samba en CUPS voor externe toegang tot gedeelde bestanden en netwerkprinters.">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" sizes="180x180">
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/script.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+
+</head>
+<body class="m-0">
+    <a href="#inhoud"
+       class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        Ga naar de inhoud
+    </a>
+
+        <header class="w-full">
+            <div class="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2">
+                <p class="text-2xl font-bold">EJA</p>
+                <button id="menuknop"
+                        type="button"
+                        aria-controls="hoofdmenu"
+                        aria-expanded="false"
+                        class="rounded-lg px-3 py-1 text-2xl text-white md:hidden">
+                    <span aria-hidden="true">☰</span>
+                    <span class="sr-only">Menu openen</span>
+                </button>
+
+                <nav id="hoofdmenu" aria-label="Hoofdmenu" class="hidden w-full md:block md:w-auto">
+                    <ul class="flex flex-col gap-2 md:flex-row md:gap-4">
+                        <li>
+                            <a href="index.html"
+                            class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="group relative">
+                            <a href="portfolio.html" class="block rounded-lg px-3 py-2">
+                                Portfolio
+                            </a>
+                            <button id="projectknop" type="button"
+                                    aria-controls="projectmenu"
+                                    aria-expanded="false"
+                                    aria-label="Toon projecten"
+                                    class="rounded-lg px-3 py-2 text-white md:hidden">
+                                ▼
+                            </button>
+
+                            <ul id="projectmenu" class="hidden pl-4 md:absolute md:left-0 md:top-full md:z-10 md:min-w-56 md:rounded-lg md:bg-[#305cff] md:p-2 md:pl-0 md:group-hover:block md:group-focus-within:block">
+                                <li><a class="block rounded-lg px-3 py-2" href="project-portfolio.html">Portfoliowebsite</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" aria-current="page" href="project-wireguard.html">WireGuard VPN</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-thuisnetwerk.html">Thuisnetwerk</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-kantoornetwerk.html">Kantoornetwerk</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-weerpagina.html">Weerpagina</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-honden-api.html">Honden-API</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="contact.html"
+                            class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                Contact
+                            </a>
+                        </li>
+
+                        <li>
+                            <button id="themaknop"
+                                    type="button"
+                                    aria-pressed="false"
+                                    class="rounded-lg px-3 py-2 font-semibold text-white hover:bg-blue-800">
+                                <span aria-hidden="true">☾</span>
+                                <span class="sr-only">Donkere modus</span>
+                            </button>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-4 gap-6 py-8">
+            <main id="inhoud" class="min-w-0 lg:col-span-3">
+    <h1 class="text-3xl font-bold">
+        WireGuard VPN met CUPS en Samba
+    </h1>
+
+    <p class="mt-3 text-gray-700">
+        Tijdens mijn opleiding PC-technicus bouwde ik een
+        Linux-testomgeving voor thuiswerkers. Met WireGuard,
+        Samba en CUPS maakte ik externe toegang tot gedeelde
+        bestanden en netwerkprinters mogelijk.
+    </p>
+
+    <section class="mt-6" aria-labelledby="slideshow-titel">
+        <h2 id="slideshow-titel">Mijn project stap voor stap</h2>
+
+        <div tabindex="0"
+             role="region"
+             aria-label="Zes illustraties met uitleg over mijn project"
+             class="mt-4 flex overflow-x-auto snap-x snap-mandatory
+                    scroll-smooth motion-reduce:scroll-auto
+                    rounded-lg border border-gray-300
+                    focus-visible:outline-2
+                    focus-visible:outline-offset-2
+                    focus-visible:outline-blue-700">
+
+            <figure id="dia-1" class="w-full shrink-0 snap-center">
+                <img src="images/wireguard-overzicht.webp"
+                     alt="Overzicht van de verbinding tussen een externe gebruiker en de virtuele projectomgeving"
+                     width="1672"
+                     height="941"
+                     class="aspect-video w-full object-contain">
+
+                <figcaption class="p-4">
+                    <h3>1. Overzicht van de projectomgeving</h3>
+
+                    <p class="mt-2 text-gray-700">
+                        Ik bouwde een omgeving waarin een gebruiker
+                        van buiten het netwerk verbinding kon maken
+                        met de Linux-server. Op die server stelde ik
+                        WireGuard, Samba en CUPS in.
+                    </p>
+                </figcaption>
+            </figure>
+
+            <figure id="dia-2" class="w-full shrink-0 snap-center">
+                <img src="images/wireguard-netwerk.webp"
+                     alt="Router met aanduidingen voor routering, NAT en port forwarding"
+                     width="1672"
+                     height="941"
+                     loading="lazy"
+                     class="aspect-video w-full object-contain">
+
+                <figcaption class="p-4">
+                    <h3>2. Het netwerk voorbereiden</h3>
+
+                    <p class="mt-2 text-gray-700">
+                        Ik configureerde de projectrouter en stelde
+                        de netwerkadressen in. Met NAT en port
+                        forwarding zorgde ik ervoor dat de nodige
+                        diensten van buitenaf bereikbaar waren.
+                    </p>
+                </figcaption>
+            </figure>
+
+            <figure id="dia-3" class="w-full shrink-0 snap-center">
+                <img src="images/wireguard-proxmox.webp"
+                     alt="Intel NUC met Proxmox, een Ubuntu Server en vijf Ubuntu-clients"
+                     width="1672"
+                     height="941"
+                     loading="lazy"
+                     class="aspect-video w-full object-contain">
+
+                <figcaption class="p-4">
+                    <h3>3. De virtuele omgeving</h3>
+
+                    <p class="mt-2 text-gray-700">
+                        Ik installeerde Proxmox op een Intel NUC.
+                        Daarop maakte ik een Ubuntu Server en vijf
+                        Ubuntu-clients aan. Ik gebruikte Bash-scripts
+                        om virtuele machines voor te bereiden.
+                    </p>
+                </figcaption>
+            </figure>
+
+            <figure id="dia-4" class="w-full shrink-0 snap-center">
+                <img src="images/wireguard-vpn.webp"
+                     alt="Een versleutelde WireGuard-verbinding tussen een laptop en een Ubuntu-server"
+                     width="1672"
+                     height="941"
+                     loading="lazy"
+                     class="aspect-video w-full object-contain">
+
+                <figcaption class="p-4">
+                    <h3>4. WireGuard configureren</h3>
+
+                    <p class="mt-2 text-gray-700">
+                        Ik configureerde de VPN-server en maakte
+                        voor iedere client een eigen configuratie.
+                        Daarna controleerde ik de verbinding met
+                        handshakes en pingtests. Ik testte ook
+                        toegang van buiten het lokale netwerk.
+                    </p>
+                </figcaption>
+            </figure>
+
+            <figure id="dia-5" class="w-full shrink-0 snap-center">
+                <img src="images/wireguard-samba.webp"
+                     alt="Gedeelde mappen voor CEO, ICT en HR met toegangsrechten per groep"
+                     width="1672"
+                     height="941"
+                     loading="lazy"
+                     class="aspect-video w-full object-contain">
+
+                <figcaption class="p-4">
+                    <h3>5. Gedeelde mappen met Samba</h3>
+
+                    <p class="mt-2 text-gray-700">
+                        Ik maakte gebruikers, groepen en gedeelde
+                        mappen voor CEO, ICT en HR. Daarna stelde
+                        ik de rechten in en testte ik of gebruikers
+                        bestanden konden lezen en schrijven in
+                        de map van hun eigen afdeling.
+                    </p>
+                </figcaption>
+            </figure>
+
+            <figure id="dia-6" class="w-full shrink-0 snap-center">
+                <img src="images/wireguard-cups.webp"
+                     alt="Drie afdelingswachtrijen die dezelfde fysieke netwerkprinter gebruiken"
+                     width="1672"
+                     height="941"
+                     loading="lazy"
+                     class="aspect-video w-full object-contain">
+
+                <figcaption class="p-4">
+                    <h3>6. Netwerkprinters met CUPS</h3>
+
+                    <p class="mt-2 text-gray-700">
+                        Ik voegde de netwerkprinter toe aan CUPS
+                        en maakte drie afdelingswachtrijen aan
+                        voor dezelfde fysieke printer. Ik koppelde
+                        de toegangsrechten aan de groepen en
+                        controleerde de status van de wachtrijen.
+                    </p>
+                </figcaption>
+            </figure>
+        </div>
+
+        <nav aria-label="Kies een dia"
+             class="mt-3 flex flex-wrap justify-center gap-2">
+
+            <a href="#dia-1"
+               class="flex size-10 items-center justify-center
+                      rounded-full bg-blue-100 text-gray-900
+                      hover:bg-blue-200 focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-blue-700">
+                <span class="sr-only">Dia </span>1
+            </a>
+
+            <a href="#dia-2"
+               class="flex size-10 items-center justify-center
+                      rounded-full bg-blue-100 text-gray-900
+                      hover:bg-blue-200 focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-blue-700">
+                <span class="sr-only">Dia </span>2
+            </a>
+
+            <a href="#dia-3"
+               class="flex size-10 items-center justify-center
+                      rounded-full bg-blue-100 text-gray-900
+                      hover:bg-blue-200 focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-blue-700">
+                <span class="sr-only">Dia </span>3
+            </a>
+
+            <a href="#dia-4"
+               class="flex size-10 items-center justify-center
+                      rounded-full bg-blue-100 text-gray-900
+                      hover:bg-blue-200 focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-blue-700">
+                <span class="sr-only">Dia </span>4
+            </a>
+
+            <a href="#dia-5"
+               class="flex size-10 items-center justify-center
+                      rounded-full bg-blue-100 text-gray-900
+                      hover:bg-blue-200 focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-blue-700">
+                <span class="sr-only">Dia </span>5
+            </a>
+
+            <a href="#dia-6"
+               class="flex size-10 items-center justify-center
+                      rounded-full bg-blue-100 text-gray-900
+                      hover:bg-blue-200 focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-blue-700">
+                <span class="sr-only">Dia </span>6
+            </a>
+        </nav>
+    </section>
+
+    <section class="mt-6">
+        <h2>Wat ik heb geleerd</h2>
+
+        <p>
+            Ik leerde hoe virtualisatie, een VPN, bestandsdeling
+            en printerbeheer samenwerken. Door problemen met
+            WireGuard en een Samba-script leerde ik ook logs
+            onderzoeken en instellingen stap voor stap controleren.
+        </p>
+
+        <p class="mt-3">
+            Dit project liet mij zien hoe belangrijk duidelijke
+            toegangsrechten en goede documentatie zijn.
+            Bij een volgende uitbreiding wil ik ook automatische
+            back-ups en monitoring toevoegen.
+        </p>
+    </section>
+
+    <div class="mt-6 flex flex-wrap items-center gap-4">
+        <a href="portfolio.html"
+        class="text-blue-700 underline hover:text-blue-900">
+            Terug naar alle projecten
+        </a>
+
+        <p class="text-sm text-gray-600">
+            Het volledige projectverslag wordt later als PDF toegevoegd.
+        </p>
+    </div>
+</main>
+
+
+
+            <aside>
+                <h2>Links / contact</h2>
+
+                <div class="mx-auto mt-6 size-28 overflow-hidden rounded-full">
+                    <img src="images/profielfoto.png"
+                        alt="Mijn profielfoto"
+                        width="400"
+                        height="533"
+                        class="h-full w-full scale-[1.4] object-cover object-[center_20%]">
+                </div>
+            </aside>
+        </div>
+
+
+        <footer class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4 py-4">
+            <p>
+                <small>
+                    &copy; <span data-jaar>2026</span> Ali El Jattari
+                </small>
+            </p>
+        </footer>
+
+</body>
+</html>

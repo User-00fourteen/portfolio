@@ -1,44 +1,44 @@
 [
   {
     "titel": "Portfoliowebsite",
-    "samenvatting": "De nieuwste projecten komen weldra online.",
-    "afbeelding": "images/placeholder.png",
-    "alt": "Tijdelijke afbeelding voor de portfoliowebsite",
+    "samenvatting": "Mijn persoonlijke portfolio, gebouwd met HTML, Tailwind CSS en JavaScript, waarin ik mijn projecten en leerproces laat zien.",
+    "afbeelding": "images/portfoliowebsite.webp",
+    "alt": "Afbeelding voor de portfoliowebsite",
     "link": "project-portfolio.html"
   },
   {
-    "titel": "WebWiz",
-    "samenvatting": "De nieuwste projecten komen weldra online.",
-    "afbeelding": "images/placeholder.png",
-    "alt": "Tijdelijke afbeelding voor WebWiz",
-    "link": "project-webwiz.html"
+    "titel": "WireGuard VPN",
+    "samenvatting": "Een Linux-testomgeving met Proxmox, WireGuard, Samba en CUPS voor externe toegang tot bestanden en printers.",
+    "afbeelding": "images/wireguard-overzicht.webp",
+    "alt": "Illustratie van de projectomgeving met WireGuard, Proxmox en Ubuntu-clients",
+    "link": "project-wireguard.html"
   },
   {
     "titel": "Thuisnetwerk",
     "samenvatting": "De nieuwste projecten komen weldra online.",
-    "afbeelding": "images/placeholder.png",
-    "alt": "Tijdelijke afbeelding voor Thuisnetwerk",
+    "afbeelding": "images/thuisnetwerk.webp",
+    "alt": "Afbeelding voor Thuisnetwerk",
     "link": "project-thuisnetwerk.html"
   },
   {
     "titel": "Kantoornetwerk",
     "samenvatting": "De nieuwste projecten komen weldra online.",
-    "afbeelding": "images/placeholder.png",
-    "alt": "Tijdelijke afbeelding voor Kantoornetwerk",
+    "afbeelding": "images/kantoornetwerk.webp",
+    "alt": "Afbeelding voor Kantoornetwerk",
     "link": "project-kantoornetwerk.html"
   },
   {
     "titel": "Weerpagina",
-    "samenvatting": "De nieuwste projecten komen weldra online.",
-    "afbeelding": "images/placeholder.png",
-    "alt": "Tijdelijke afbeelding voor de weerpagina",
+    "samenvatting": "Een weerpagina die met JavaScript de huidige temperatuur en windsnelheid in Antwerpen ophaalt via Open-Meteo.",
+    "afbeelding": "images/het-weer.webp",
+    "alt": "Het weer, witte tekst op een blauwe achtergrond",
     "link": "project-weerpagina.html"
   },
   {
     "titel": "Honden-API",
     "samenvatting": "Een voorbeeldpagina die een foto ophaalt via de Dog API.",
-    "afbeelding": "images/placeholder.png",
-    "alt": "Tijdelijke afbeelding voor de Honden-API",
+    "afbeelding": "images/hond.webp",
+    "alt": "Wit hondenhoofd met de tekst Honden-API op een blauwe achtergrond",
     "link": "project-honden-api.html"
   }
 ]

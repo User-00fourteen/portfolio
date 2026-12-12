@@ -8,12 +8,13 @@
           content="Een project waarin ik met JavaScript een hondenfoto ophaal via een API.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-    <link rel="icon" href="icon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <script defer src="js/menu.js"></script>
     <script defer src="js/honden-api.js"></script>
     <script defer src="js/script.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 
 </head>
 <body class="m-0">
@@ -56,17 +57,12 @@
                             </button>
 
                             <ul id="projectmenu" class="hidden pl-4 md:absolute md:left-0 md:top-full md:z-10 md:min-w-56 md:rounded-lg md:bg-[#305cff] md:p-2 md:pl-0 md:group-hover:block md:group-focus-within:block">
-                                <li>
-                                    <a href="project-honden-api.html" aria-current="page"
-                                    class="block rounded-lg px-3 py-2">
-                                        Honden-API
-                                    </a>
-                                </li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-portfolio.html">Portfoliowebsite</a></li>
-                                <li><a class="block rounded-lg px-3 py-2" href="project-webwiz.html">WebWiz</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-wireguard.html">WireGuard VPN</a></li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-thuisnetwerk.html">Thuisnetwerk</a></li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-kantoornetwerk.html">Kantoornetwerk</a></li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-weerpagina.html">Weerpagina</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" aria-current="page" href="project-honden-api.html">Honden-API</a></li> 
                             </ul>
                         </li>
 
@@ -75,6 +71,16 @@
                             class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                                 Contact
                             </a>
+                        </li>
+
+                        <li>
+                            <button id="themaknop"
+                                    type="button"
+                                    aria-pressed="false"
+                                    class="rounded-lg px-3 py-2 font-semibold text-white hover:bg-blue-800">
+                                <span aria-hidden="true">☾</span>
+                                <span class="sr-only">Donkere modus</span>
+                            </button>
                         </li>
                     </ul>
                 </nav>
@@ -86,7 +92,11 @@
             <h1 class="text-3xl font-bold">Honden-API</h1>
 
             <p class="mt-4">
-                Deze pagina haalt met JavaScript een hondenfoto op via de Dog API.
+                Deze pagina haalt met JavaScript en fetch een willekeurige
+                hondenfoto op via de Dog CEO API. Het JSON-antwoord bevat de
+                fotolink, die mijn script in een HTML-sjabloon invult.
+                Bij een fout verschijnt een melding. Vernieuw de pagina
+                om opnieuw een foto op te vragen.
             </p>
 
             <p id="api-melding" role="status" class="mt-4">
@@ -105,6 +115,13 @@
                     <figcaption data-veld="bijschrift" class="mt-3"></figcaption>
                 </figure>
             </template>
+
+            <p class="mt-6 flex flex-wrap items-center gap-4">
+                    <a href="portfolio.html"
+                    class="text-blue-700 underline hover:text-blue-900">
+                        Terug naar alle projecten
+                    </a>
+                </p>
             </main>
 
 
@@ -125,7 +142,7 @@
         <footer class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4 py-4">
             <p>
                 <small>
-                    &copy; <span data-jaar>2026</span> EJA
+                    &copy; <span data-jaar>2026</span> Ali El Jattari
                 </small>
             </p>
         </footer>

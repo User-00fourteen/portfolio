@@ -6,27 +6,65 @@
 
     <title>Pagina niet gevonden — EJA</title>
 
-    <link rel="stylesheet"
-          href="https://ali-eljattari-portfolio.netlify.app/css/tailwind.css">
+    <link rel="stylesheet" href="https://ali-eljattari-portfolio.netlify.app/css/tailwind.css">
+    <link rel="stylesheet" href="https://ali-eljattari-portfolio.netlify.app/css/style.css">
+    <link rel="icon" href="https://ali-eljattari-portfolio.netlify.app/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="https://ali-eljattari-portfolio.netlify.app/images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="https://ali-eljattari-portfolio.netlify.app/images/apple-touch-icon.png" sizes="180x180">
+     <script src="https://ali-eljattari-portfolio.netlify.app/js/script.js" defer></script>       
+    <script defer src="https://ali-eljattari-portfolio.netlify.app/js/dark-mode.js"></script>
+    <style>
+        .foutpagina {
+            min-height: 80vh;
+            overflow: hidden;
+            padding: 48px 20px 0;
+            background-color: #305cff;
+            color: white;
+            text-align: center;
+        }
 
-    <link rel="stylesheet"
-          href="https://ali-eljattari-portfolio.netlify.app/css/style.css">
+        .foutpagina h1 {
+            margin: 0;
+            font-size: clamp(64px, 12vw, 110px);
+            font-weight: 700;
+        }
 
-    <link rel="icon"
-          href="https://ali-eljattari-portfolio.netlify.app/images/favicon-32.png"
-          type="image/png"
-          sizes="32x32">
+        .foutpagina h2 {
+            margin: 8px 0;
+            font-size: 28px;
+        }
 
-    <link rel="icon"
-          href="https://ali-eljattari-portfolio.netlify.app/images/icon.svg"
-          type="image/svg+xml">
+        .foutpagina p {
+            margin: 16px 0 28px;
+        }
 
-    <link rel="apple-touch-icon"
-          href="https://ali-eljattari-portfolio.netlify.app/images/apple-touch-icon.png"
-          sizes="180x180">
+        .foutpagina a {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 8px;
+            background-color: white;
+            color: #1e40af;
+            font-weight: 600;
+            text-decoration: none;
+        }
 
-    <script src="https://ali-eljattari-portfolio.netlify.app/js/script.js"
-            defer></script>
+        .foutpagina a:hover {
+            background-color: #dbeafe;
+        }
+
+        .foutpagina a:focus-visible {
+            outline: 3px solid white;
+            outline-offset: 5px;
+        }
+
+        #wereldbol {
+            display: block;
+            width: min(100%, 600px);
+            height: auto;
+            margin: 32px auto -100px;
+            aspect-ratio: 1;
+        }
+    </style>
 </head>
 
 <body class="m-0">
@@ -39,23 +77,26 @@
         </div>
     </header>
 
-    <main class="mx-auto max-w-6xl px-4 py-16">
-        <p class="text-6xl font-bold text-blue-700">404</p>
+    <main class="foutpagina">
+        <h1>404</h1>
 
-        <h1 class="mt-4 text-3xl font-bold">Pagina niet gevonden</h1>
+        <h2>Even de weg kwijt?</h2>
 
-        <p class="mt-4 text-gray-700">
-            De pagina die je zoekt bestaat niet of is verplaatst.
-            Via de knop hieronder kun je terug naar mijn portfolio.
+        <p>
+            Deze pagina bestaat niet of is verplaatst.
+            Ga terug naar mijn homepage.
         </p>
 
-        <a href="https://ali-eljattari-portfolio.netlify.app/"
-           class="mt-6 inline-block rounded-lg bg-blue-700 px-5 py-3
-                  font-semibold text-white hover:bg-blue-800
-                  focus-visible:outline-2 focus-visible:outline-offset-2
-                  focus-visible:outline-blue-700">
-            Naar de startpagina
+        <a href="https://ali-eljattari-portfolio.netlify.app/">
+            Terug naar Home
         </a>
+
+        <canvas
+            id="wereldbol"
+            width="1200"
+            height="1200"
+            aria-hidden="true">
+        </canvas>
     </main>
 
     <footer class="mx-auto max-w-6xl px-4 py-4">

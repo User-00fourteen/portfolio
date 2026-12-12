@@ -8,11 +8,12 @@
           content="Lees hoe ik mijn portfoliowebsite heb opgebouwd met HTML en Tailwind CSS.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-    <link rel="icon" href="icon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <script defer src="js/menu.js"></script>
     <script defer src="js/script.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 
 </head>
 <body class="m-0">
@@ -61,7 +62,7 @@
                                         Portfoliowebsite
                                     </a>
                                 </li>
-                                <li><a class="block rounded-lg px-3 py-2" href="project-webwiz.html">WebWiz</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-wireguard.html">WireGuard VPN</a></li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-thuisnetwerk.html">Thuisnetwerk</a></li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-kantoornetwerk.html">Kantoornetwerk</a></li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-weerpagina.html">Weerpagina</a></li>
@@ -75,65 +76,178 @@
                                 Contact
                             </a>
                         </li>
+
+                        <li>
+                            <button id="themaknop"
+                                    type="button"
+                                    aria-pressed="false"
+                                    class="rounded-lg px-3 py-2 font-semibold text-white hover:bg-blue-800">
+                                <span aria-hidden="true">☾</span>
+                                <span class="sr-only">Donkere modus</span>
+                            </button>
+                        </li>
                     </ul>
                 </nav>
             </div>
         </header>
 
         <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-4 gap-6 py-8">
-            <main id="inhoud" class="lg:col-span-3">
-            <h1 class="text-3xl font-bold">Mijn portfoliowebsite</h1>
-            <p>Hier beschrijf ik mijn eigen portfoliowebsite.</p>
+            <main id="inhoud" class="min-w-0 lg:col-span-3">
+    <h1 class="text-3xl font-bold">Mijn portfoliowebsite</h1>
 
+    <p class="mt-4">
+        Ik bouwde deze website met HTML, Tailwind CSS en JavaScript.
+        Hier toon ik mijn projecten en wat ik tijdens mijn opleiding leer.
+    </p>
 
-                <section>
-                    <h2>Over dit project</h2>
-                    <p>Beschrijf hier wat je hebt gemaakt.</p>
+    <section aria-labelledby="slideshow-titel" class="mt-8">
+        <h2 id="slideshow-titel">Mijn website in beeld</h2>
 
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                        <article>
-                            <h3>Rol</h3>
-                            <p>Jouw rol in het project.</p>
-                        </article>
+        <div
+            tabindex="0"
+            role="region"
+            aria-label="Vijf screenshots van mijn portfoliowebsite"
+            class="mt-4 flex overflow-x-auto snap-x snap-mandatory scroll-smooth motion-reduce:scroll-auto rounded-lg border border-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
 
-                        <article>
-                            <h3>Tools</h3>
-                            <p>De gebruikte tools.</p>
-                        </article>
+            <figure id="portfolio-dia-1"
+                    class="min-w-0 w-full shrink-0 snap-center">
+                <img
+                    src="images/home.webp"
+                    alt="Homepage met mijn introductie en uitgelichte projecten"
+                    width="1181"
+                    height="1016"
+                    class="h-96 w-full object-contain">
 
-                        <article>
-                            <h3>Resultaat</h3>
-                            <p>Wat je hebt bereikt.</p>
-                        </article>
-                    </div>
-                </section>
+                <figcaption class="p-4">
+                    <h3 class="font-semibold">1. De homepage</h3>
+                    <p class="mt-2">
+                        Op mijn homepage stel ik mezelf en mijn opleiding
+                        voor. Bezoekers vinden er ook links naar
+                        uitgelichte projecten.
+                    </p>
+                </figcaption>
+            </figure>
 
-                <section>
-                    <h2>Aanpak</h2>
+            <figure id="portfolio-dia-2"
+                    class="min-w-0 w-full shrink-0 snap-center">
+                <img
+                    src="images/portfolio.webp"
+                    alt="Projectoverzicht met zes projectkaartjes"
+                    width="1184"
+                    height="1131"
+                    loading="lazy"
+                    class="h-96 w-full object-contain">
 
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                        <article>
-                            <h3>Stap 1</h3>
-                            <p>Beschrijf de eerste stap.</p>
-                        </article>
+                <figcaption class="p-4">
+                    <h3 class="font-semibold">2. Het projectoverzicht</h3>
+                    <p class="mt-2">
+                        Deze pagina toont mijn zes projecten.
+                        JavaScript haalt de inhoud van de kaartjes
+                        uit een JSON-bestand en vult een HTML-sjabloon in.
+                    </p>
+                </figcaption>
+            </figure>
 
-                        <article>
-                            <h3>Stap 2</h3>
-                            <p>Beschrijf de tweede stap.</p>
-                        </article>
+            <figure id="portfolio-dia-3"
+                    class="min-w-0 w-full shrink-0 snap-center">
+                <img
+                    src="images/project.webp"
+                    alt="WireGuard-projectpagina met een slideshow en uitleg"
+                    width="1138"
+                    height="1185"
+                    loading="lazy"
+                    class="h-96 w-full object-contain">
 
-                        <article>
-                            <h3>Stap 3</h3>
-                            <p>Beschrijf de derde stap.</p>
-                        </article>
-                    </div>
-                </section>
+                <figcaption class="p-4">
+                    <h3 class="font-semibold">3. Een projectpagina</h3>
+                    <p class="mt-2">
+                        Op deze detailpagina leg ik mijn WireGuard-project
+                        uit. De slideshow toont de verschillende onderdelen.
+                        Onderaan beschrijf ik wat ik heb geleerd.
+                    </p>
+                </figcaption>
+            </figure>
 
-                <section>
-                    <h2>Resultaat</h2>
-                    <p>Beschrijf het uiteindelijke resultaat.</p>
-                </section>
-            </main>
+            <figure id="portfolio-dia-4"
+                    class="min-w-0 w-full shrink-0 snap-center">
+                <img
+                    src="images/contact.webp"
+                    alt="Contactpagina met een formulier en een kaart met mijn EJA-marker"
+                    width="1158"
+                    height="1005"
+                    loading="lazy"
+                    class="h-96 w-full object-contain">
+
+                <figcaption class="p-4">
+                    <h3 class="font-semibold">4. De contactpagina</h3>
+                    <p class="mt-2">
+                        Bezoekers kunnen hier het contactformulier invullen.
+                        Daarnaast staat een kaart die ik met Leaflet
+                        toevoeg. Mijn eigen logo dient als kaartmarker.
+                    </p>
+                </figcaption>
+            </figure>
+
+            <figure id="portfolio-dia-5"
+                    class="min-w-0 w-full shrink-0 snap-center">
+                <img
+                    src="images/html-code.webp"
+                    alt="HTML-code van mijn homepage met de header en navigatie"
+                    width="1359"
+                    height="994"
+                    loading="lazy"
+                    class="h-96 w-full object-contain">
+
+                <figcaption class="p-4">
+                    <h3 class="font-semibold">5. De code achter de website</h3>
+                    <p class="mt-2">
+                        HTML bepaalt de structuur van mijn pagina’s.
+                        Met Tailwind-klassen pas ik de opmaak en indeling
+                        aan verschillende schermgroottes aan.
+                        JavaScript zorgt onder andere voor het mobiele menu.
+                    </p>
+                </figcaption>
+            </figure>
+        </div>
+
+        <nav aria-label="Kies een screenshot"
+             class="mt-4 flex flex-wrap justify-center gap-2">
+            <a href="#portfolio-dia-1" aria-label="Screenshot 1: homepage"
+               class="flex size-10 items-center justify-center rounded-full bg-blue-100 text-blue-950 hover:bg-blue-200">1</a>
+
+            <a href="#portfolio-dia-2" aria-label="Screenshot 2: projectoverzicht"
+               class="flex size-10 items-center justify-center rounded-full bg-blue-100 text-blue-950 hover:bg-blue-200">2</a>
+
+            <a href="#portfolio-dia-3" aria-label="Screenshot 3: projectpagina"
+               class="flex size-10 items-center justify-center rounded-full bg-blue-100 text-blue-950 hover:bg-blue-200">3</a>
+
+            <a href="#portfolio-dia-4" aria-label="Screenshot 4: contactpagina"
+               class="flex size-10 items-center justify-center rounded-full bg-blue-100 text-blue-950 hover:bg-blue-200">4</a>
+
+            <a href="#portfolio-dia-5" aria-label="Screenshot 5: HTML-code"
+               class="flex size-10 items-center justify-center rounded-full bg-blue-100 text-blue-950 hover:bg-blue-200">5</a>
+        </nav>
+    </section>
+
+    <section class="mt-8">
+        <h2>Wat ik heb geleerd</h2>
+
+        <p class="mt-4">
+            Ik leerde hoe HTML, CSS en JavaScript samenwerken.
+            Ik oefende met een responsieve indeling, navigatie,
+            formulieren en het ophalen van gegevens.
+            Door mijn pagina’s te testen en aan te passen,
+            leerde ik fouten stap voor stap oplossen.
+        </p>
+    </section>
+
+    <p class="mt-6">
+        <a href="portfolio.html"
+           class="text-blue-700 underline hover:text-blue-900">
+            Terug naar alle projecten
+        </a>
+    </p>
+</main>
 
 
 
@@ -154,7 +268,7 @@
         <footer class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4 py-4">
             <p>
                 <small>
-                    &copy; <span data-jaar>2026</span> EJA
+                    &copy; <span data-jaar>2026</span> Ali El Jattari
                 </small>
             </p>
         </footer>

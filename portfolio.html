@@ -8,12 +8,13 @@
           content="Ontdek mijn portfolio met een overzicht van mijn vaardigheden, werk en ontwikkeling binnen IT.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-    <link rel="icon" href="icon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <script defer src="js/menu.js"></script>
     <script defer src="js/portfolio.js"></script>
     <script defer src="js/script.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 </head>
 <body class="m-0">
     <a href="#inhoud"
@@ -57,7 +58,7 @@
 
                             <ul id="projectmenu" class="hidden pl-4 md:absolute md:left-0 md:top-full md:z-10 md:min-w-56 md:rounded-lg md:bg-[#305cff] md:p-2 md:pl-0 md:group-hover:block md:group-focus-within:block">
                                 <li><a class="block rounded-lg px-3 py-2" href="project-portfolio.html">Portfoliowebsite</a></li>
-                                <li><a class="block rounded-lg px-3 py-2" href="project-webwiz.html">WebWiz</a></li>
+                                <li><a class="block rounded-lg px-3 py-2" href="project-wireguard.html">WireGuard VPN</a></li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-thuisnetwerk.html">Thuisnetwerk</a></li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-kantoornetwerk.html">Kantoornetwerk</a></li>
                                 <li><a class="block rounded-lg px-3 py-2" href="project-weerpagina.html">Weerpagina</a></li>
@@ -70,6 +71,16 @@
                             class="block rounded-lg px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                                 Contact
                             </a>
+                        </li>
+
+                        <li>
+                            <button id="themaknop"
+                                    type="button"
+                                    aria-pressed="false"
+                                    class="rounded-lg px-3 py-2 font-semibold text-white hover:bg-blue-800">
+                                <span aria-hidden="true">☾</span>
+                                <span class="sr-only">Donkere modus</span>
+                            </button>
                         </li>
                     </ul>
                 </nav>
@@ -92,22 +103,27 @@
                 </section>
 
                 <template id="sjabloon">
-                    <article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl">
+                    <article
+                        style="padding: 0;"
+                        class="overflow-hidden rounded-lg border border-gray-200 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl">
+
                         <img
                             data-veld="afbeelding"
                             src="images/placeholder.png"
                             alt=""
-                            class="h-40 w-full rounded-lg object-cover"
-                        >
+                            class="block h-40 w-full object-cover">
 
-                        <h3 data-veld="titel" class="mt-4 font-semibold"></h3>
-                        <p data-veld="samenvatting" class="mt-2 text-gray-700"></p>
+                        <div class="p-6">
+                            <h3 data-veld="titel" class="font-semibold"></h3>
 
-                        <a
-                            data-veld="link"
+                            <p data-veld="samenvatting"
+                            class="mt-2 text-gray-700"></p>
+
+                            <a data-veld="link"
                             href="#"
-                            class="mt-4 inline-block rounded text-blue-700 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                        ></a>
+                            class="mt-4 inline-block rounded text-blue-700 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            </a>
+                        </div>
                     </article>
                 </template>
             </main>
@@ -128,7 +144,7 @@
         <footer class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4 py-4">
             <p>
                 <small>
-                    &copy; <span data-jaar>2026</span> EJA
+                    &copy; <span data-jaar>2026</span> Ali El Jattari
                 </small>
             </p>
         </footer>
