@@ -5,14 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Pagina niet gevonden — EJA</title>
-
-    <link rel="stylesheet" href="https://ali-eljattari-portfolio.netlify.app/css/tailwind.css">
-    <link rel="stylesheet" href="https://ali-eljattari-portfolio.netlify.app/css/style.css">
-    <link rel="icon" href="https://ali-eljattari-portfolio.netlify.app/images/favicon-32.png" type="image/png" sizes="32x32">
-    <link rel="icon" href="https://ali-eljattari-portfolio.netlify.app/images/icon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="https://ali-eljattari-portfolio.netlify.app/images/apple-touch-icon.png" sizes="180x180">
-     <script src="https://ali-eljattari-portfolio.netlify.app/js/script.js" defer></script>       
-    <script defer src="https://ali-eljattari-portfolio.netlify.app/js/dark-mode.js"></script>
+    <meta property="og:title" content="Pagina niet gevonden | Ali El Jattari">
+    <meta property="og:description"
+        content="Deze pagina bestaat niet. Ga terug naar het portfolio van Ali El Jattari om zijn projecten te bekijken.">
+    <meta property="og:url"
+        content="https://ali-eljattari.netlify.app/404.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:image"
+        content="https://ali-eljattari.netlify.app/images/logo-eja.jpg">
+    <meta property="og:image:alt"
+        content="EJA in witte letters op een blauwe achtergrond">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <link rel="stylesheet" href="https://ali-eljattari.netlify.app/css/tailwind.css">
+    <link rel="stylesheet" href="https://ali-eljattari.netlify.app/css/style.css">
+    <link rel="icon" href="https://ali-eljattari.netlify.app/images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="https://ali-eljattari.netlify.app/images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="https://ali-eljattari.netlify.app/images/apple-touch-icon.png" sizes="180x180">
+    <link rel="canonical" href="https://ali-eljattari.netlify.app/404.html">
+     <script src="https://ali-eljattari.netlify.app/js/script.js" defer></script>       
+    <script defer src="https://ali-eljattari.netlify.app/js/dark-mode.js"></script>
     <style>
         .foutpagina {
             min-height: 80vh;
@@ -69,11 +82,19 @@
 
 <body class="m-0">
     <header class="w-full">
-        <div class="mx-auto flex min-h-16 max-w-6xl items-center px-4 py-2">
-            <a href="https://ali-eljattari-portfolio.netlify.app/"
-               class="text-2xl font-bold text-white">
+        <div class="mx-auto flex min-h-16 max-w-6xl items-center justify-between px-4 py-2">
+            <a href="https://ali-eljattari.netlify.app/"
+            class="text-2xl font-bold text-white">
                 EJA
             </a>
+
+            <button id="themaknop"
+                    type="button"
+                    aria-pressed="false"
+                    class="rounded-lg px-3 py-2 font-semibold text-white hover:bg-blue-800">
+                <span aria-hidden="true">☾</span>
+                <span class="sr-only">Donkere modus</span>
+            </button>
         </div>
     </header>
 
@@ -87,7 +108,7 @@
             Ga terug naar mijn homepage.
         </p>
 
-        <a href="https://ali-eljattari-portfolio.netlify.app/">
+        <a href="https://ali-eljattari.netlify.app/">
             Terug naar Home
         </a>
 

@@ -4,13 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <meta name="description" 
-          content="Ontdek mijn portfolio met een overzicht van mijn vaardigheden, werk en ontwikkeling binnen IT.">
+    <meta name="description"  content="Ontdek mijn portfolio met een overzicht van mijn vaardigheden, werk en ontwikkeling binnen IT.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:image"
+        content="https://ali-eljattari.netlify.app/images/logo-eja.jpg">
+    <meta property="og:image:alt"
+        content="EJA in witte letters op een blauwe achtergrond">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:title" content="Mijn projecten | Ali El Jattari">
+    <meta property="og:description"
+        content="Bekijk mijn zes projecten rond webtechnologie, netwerken, Linux en API's.">
+    <meta property="og:url"
+        content="https://ali-eljattari.netlify.app/portfolio.html">   
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="images/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="canonical" href="https://ali-eljattari.netlify.app/portfolio.html">
     <script defer src="js/menu.js"></script>
     <script defer src="js/portfolio.js"></script>
     <script defer src="js/script.js"></script>
@@ -94,12 +107,51 @@
                 <section aria-labelledby="projectoverzicht">
                     <h2 id="projectoverzicht">Projectoverzicht</h2>
 
-                    <p id="melding" role="status" class="mb-4 text-gray-700">
+                    <p id="melding" role="status" class="mb-4 min-h-6 text-gray-700">
                         Projecten laden…
                     </p>
 
-                    <div id="lijst" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    <div id="lijst" class="grid min-h-screen grid-cols-1 gap-4 sm:min-h-0 sm:grid-cols-2 lg:grid-cols-3">
                     </div>
+
+                    <noscript>
+                        <p class="mt-4">
+                            JavaScript is uitgeschakeld. Bekijk mijn projecten via deze links:
+                        </p>
+
+                        <ul class="mt-4 list-disc space-y-2 pl-6">
+                            <li>
+                                <a href="project-portfolio.html" class="underline">
+                                    Portfoliowebsite
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project-wireguard.html" class="underline">
+                                    WireGuard VPN met CUPS en Samba
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project-thuisnetwerk.html" class="underline">
+                                    Thuisnetwerk
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project-kantoornetwerk.html" class="underline">
+                                    Kantoornetwerk
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project-weerpagina.html" class="underline">
+                                    Weerpagina
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project-honden-api.html" class="underline">
+                                    Honden-API
+                                </a>
+                            </li>
+                        </ul>
+                    </noscript>
                 </section>
 
                 <template id="sjabloon">
@@ -132,10 +184,10 @@
                 <h2>Links / contact</h2>
 
                 <div class="mx-auto mt-6 size-28 overflow-hidden rounded-full">
-                    <img src="images/profielfoto.png"
+                    <img src="images/profielfoto.webp"
                         alt="Mijn profielfoto"
-                        width="400"
-                        height="533"
+                        width="240"
+                        height="320"
                         class="h-full w-full scale-[1.4] object-cover object-[center_20%]">
                 </div>
             </aside>

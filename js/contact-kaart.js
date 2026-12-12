@@ -1,9 +1,11 @@
 const locatie = [51.227, 4.452];
 
-const kaart = L.map("kaart").setView(locatie, 14);
+const kaart = L.map("kaart", {
+    maxZoom: 12,
+}).setView(locatie, 12);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19,
+    maxZoom: 12,
     attribution:
         '&copy; <a href="https://www.openstreetmap.org/copyright">' +
         'OpenStreetMap</a>-bijdragers'
