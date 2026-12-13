@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Pagina niet gevonden — EJA</title>
+    <meta name="description" content="Deze pagina bestaat niet of is verplaatst. Ga terug naar het portfolio van Ali El Jattari.">
     <meta property="og:title" content="Pagina niet gevonden | Ali El Jattari">
     <meta property="og:description"
         content="Deze pagina bestaat niet. Ga terug naar het portfolio van Ali El Jattari om zijn projecten te bekijken.">
@@ -24,63 +25,14 @@
     <link rel="icon" href="https://ali-eljattari.netlify.app/images/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="https://ali-eljattari.netlify.app/images/apple-touch-icon.png" sizes="180x180">
     <link rel="canonical" href="https://ali-eljattari.netlify.app/404.html">
-     <script src="https://ali-eljattari.netlify.app/js/script.js" defer></script>       
+    <script src="https://ali-eljattari.netlify.app/js/script.js" defer></script>       
     <script defer src="https://ali-eljattari.netlify.app/js/dark-mode.js"></script>
-    <style>
-        .foutpagina {
-            min-height: 80vh;
-            overflow: hidden;
-            padding: 48px 20px 0;
-            background-color: #305cff;
-            color: white;
-            text-align: center;
-        }
-
-        .foutpagina h1 {
-            margin: 0;
-            font-size: clamp(64px, 12vw, 110px);
-            font-weight: 700;
-        }
-
-        .foutpagina h2 {
-            margin: 8px 0;
-            font-size: 28px;
-        }
-
-        .foutpagina p {
-            margin: 16px 0 28px;
-        }
-
-        .foutpagina a {
-            display: inline-block;
-            padding: 12px 24px;
-            border-radius: 8px;
-            background-color: white;
-            color: #1e40af;
-            font-weight: 600;
-            text-decoration: none;
-        }
-
-        .foutpagina a:hover {
-            background-color: #dbeafe;
-        }
-
-        .foutpagina a:focus-visible {
-            outline: 3px solid white;
-            outline-offset: 5px;
-        }
-
-        #wereldbol {
-            display: block;
-            width: min(100%, 600px);
-            height: auto;
-            margin: 32px auto -100px;
-            aspect-ratio: 1;
-        }
-    </style>
 </head>
 
 <body class="m-0">
+    <a href="#inhoud" class="sr-only focus:not-sr-only">
+        Ga naar de inhoud
+    </a>
     <header class="w-full">
         <div class="mx-auto flex min-h-16 max-w-6xl items-center justify-between px-4 py-2">
             <a href="https://ali-eljattari.netlify.app/"
@@ -98,7 +50,7 @@
         </div>
     </header>
 
-    <main class="foutpagina">
+    <main id="inhoud" class="foutpagina">
         <h1>404</h1>
 
         <h2>Even de weg kwijt?</h2>
@@ -111,19 +63,12 @@
         <a href="https://ali-eljattari.netlify.app/">
             Terug naar Home
         </a>
-
-        <canvas
-            id="wereldbol"
-            width="1200"
-            height="1200"
-            aria-hidden="true">
-        </canvas>
     </main>
 
     <footer class="mx-auto max-w-6xl px-4 py-4">
         <p>
             <small>
-                &copy; <span data-jaar>2026</span> EJA
+                &copy; <span data-jaar>2026</span> Ali El Jattari
             </small>
         </p>
     </footer>

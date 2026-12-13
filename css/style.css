@@ -181,3 +181,68 @@ html.dark {
     outline-color: #93c5fd;
     box-shadow: none;
 }
+
+.foutpagina {
+            min-height: 80vh;
+            overflow: hidden;
+            padding: 48px 20px 0;
+            background-color: #305cff;
+            color: white;
+            text-align: center;
+        }
+
+        .foutpagina h1 {
+            margin: 0;
+            font-size: clamp(64px, 12vw, 110px);
+            font-weight: 700;
+        }
+
+        .foutpagina h2 {
+            margin: 8px 0;
+            font-size: 28px;
+        }
+
+        .foutpagina p {
+            margin: 16px 0 28px;
+        }
+
+        .foutpagina a {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 8px;
+            background-color: white;
+            color: #1e40af;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .foutpagina a:hover {
+            background-color: #dbeafe;
+        }
+
+        .foutpagina a:focus-visible {
+            outline: 3px solid white;
+            outline-offset: 5px;
+        }
+
+        #wereldbol {
+            display: block;
+            width: min(100%, 600px);
+            height: auto;
+            margin: 32px auto -100px;
+            aspect-ratio: 1;
+        }
+
+.hondenkaart {
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+}
+
+.hondenfoto {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 400px;
+}

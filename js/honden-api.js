@@ -22,9 +22,6 @@ fetch("https://dog.ceo/api/breed/hound/images/random")
         foto.src = data.message;
         foto.alt = "Foto van een hond van het ras hound";
 
-        kaartje.querySelector('[data-veld="bijschrift"]').textContent =
-            "Een foto opgehaald via de Dog API.";
-
         apiResultaat.append(kaartje);
         apiMelding.textContent = "";
     })
