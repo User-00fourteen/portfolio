@@ -13,9 +13,9 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 
 const mijnLogo = L.icon({
     iconUrl: "images/logo.png",
-    iconSize: [48, 43],
-    iconAnchor: [24, 21.5],
-    popupAnchor: [0, -23]
+    iconSize: [48, 48],
+    iconAnchor: [24, 24],
+    popupAnchor: [0, -24]
 });
 
 L.marker(locatie, {
